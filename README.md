@@ -273,6 +273,4 @@ support).
 
 ## License
 
-No license file is currently present in this repository. Add a `LICENSE` file at the
-repository root and update this section before publishing, or omit this section
-entirely if the project is intended to remain unlicensed/all-rights-reserved.
+No license has been specified for this repository. Until one is added, all rights are reserved by the authors and the code may not be reused, modified, or distributed.
